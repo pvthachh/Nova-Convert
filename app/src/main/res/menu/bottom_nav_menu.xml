@@ -1,0 +1,16 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_quantities"
+        android:icon="@drawable/ic_bnv_quantities"
+        android:title="@string/string_main_bnv_quantities"/>
+
+    <item
+        android:id="@+id/nav_favorites"
+        android:icon="@drawable/ic_bnv_favorites"
+        android:title="@string/string_main_bnv_favorites"/>
+
+    <item
+        android:id="@+id/nav_more"
+        android:icon="@drawable/ic_bnv_more"
+        android:title="@string/string_main_bnv_more"/>
+</menu>
